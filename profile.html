@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>Profile Page</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body class="profile-page">
+        <nav class="navbar">
+        <div class="nav">
+            <div class="left">
+                <div><img src="images/Logo.png" alt="logo"></div>
+                <div><a href="#">financy</a></div>
+            </div>
+
+            <div class="right">
+                <a href="dashboard.html">Overview</a>
+                <a href="expense.html">Transactions</a>
+                <a href="#analytics">Analytics</a>
+                <a href="profile.html" class="active">Account</a>
+                <a href="#wallet">Wallet</a>
+            </div>
+
+            <div class="icons">
+                <a href="#"><img src="images/Frame.png" alt="settings"></a>
+                <a href="#"><img src="images/Frame (3).png" alt="notification"></a>
+                <a id="profileIcon"></a>
+            </div>
+            <button class="menu-btn" onclick="toggleMenu()">☰</button>
+        </div>
+        </nav>
+        
+            <div class="profile-heading">
+            <h3>Profile</h3>
+            <p>Enter the details of your latest details to keep your account updated.</p>
+            </div>
+         <div class="profile">
+            <div class="profile-changes">
+                <div class="james">
+                    <div class="profile-person">
+                        <div>
+                            <img src="images/User profile large.png" alt="userprofile">
+                        </div>
+                        <div class="person-details">
+                            <h3>James Wilson</h3>
+                            <p>Member since Jan 2023</p>
+                        </div>
+                    </div>
+                    <form id="profile-form">
+                        <label for="fullname" id="fullname">Full Name</label><br>
+                        <input type="text" id="fullname" name="fullname" placeholder="James wilson"><br>
+                        <label class="email" for="email" id="email">Email Address</label><br>
+                        <input type="email" id="email" name="email" placeholder="james.wilson@financeflow.com"><br>
+                        <button type="submit" id="save-profile">Save Profile Changes</button>
+                    </form>
+                </div>
+                <div class="security">
+                    <div class="image">
+                        <div class="imgg"><img src="images/Container (13).png" alt="icon"></div>
+                        <h3>Security</h3>
+                    </div>
+                    <div class="points">
+                        <div>
+                            <h4>Password</h4>
+                            <p>Last changed 3 months ago</p>
+                        </div>
+                        <div>
+                            <a>Update</a>
+                        </div>
+                    </div>
+                    <div class="points">
+                        <div>
+                            <h4>Password</h4>
+                            <p>Last changed 3 months ago</p>
+                        </div>
+                        <div>
+                            <a>Update</a>
+                        </div>
+                    </div>
+                    <div class="points">
+                        <div>
+                            <h4>Two-Factor Auth</h4>
+                            <p>Enhanced account security</p>
+                        </div>
+                        <div>
+                            <input type="checkbox" id="toggle" name="toggle">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="preferences">
+                <div class="prefer">
+                    <div class="heading">
+                        <div class="prefers"><img src="images/Container (15).png" alt="prefer"></div>
+                        <div><h3>Preferences</h3></div>
+                    </div>
+                    <div class="display-region">
+                        <div class="display">
+                            <h4>DISPLAY & REGIONAL</h4>
+                            <label>Primary Currency</label><br>
+                            <select id="rupee">
+                                <option>USD - US Dollar ($)</option>
+                                <option>IND - Rupee</option>
+                            </select><br><br><br>
+                             <label>Date Format</label><br>
+                            <select id="month">
+                                <option>MM/DD/YYYY</option>
+                                <option>DD/MM/YYYY</option>
+                            </select>
+                        </div>
+                        <div class="notifications">
+                            <div class="head"><h4>NOTIFICATIONS</h4>
+                        </div>
+                        <div class="all-points">
+                        <div class="points">
+                        <div>
+                            <h4>Email Notifications</h4>
+                            <p>Daily summary and alerts</p>
+                        </div>
+                        <div>
+                            <input type="checkbox" id="toggle" name="toggle">
+                        </div>
+                        </div>
+                        <div class="points">
+                        <div>
+                            <h4>Push Alerts</h4>
+                            <p>Real-time transaction updates</p>
+                        </div>
+                        <div>
+                            <input type="checkbox" id="toggle" name="toggle">
+                        </div>
+                        </div>
+                        <div class="points">
+                        <div>
+                            <h4>Smart Insights</h4>
+                            <p>Personalized budget tips</p>
+                        </div>
+                        <div>
+                            <input type="checkbox" id="toggle" name="toggle">
+                        </div>
+                    </div>
+                    </div>
+
+                        </div>
+                        
+                    </div>
+                   <hr class="hr-line">
+                    <div class="btns2">
+                        <button class="discard">Discard</button>
+                        <button class="save-all">Save All Preferences</button>
+                        </div>
+            </div>
+            <div class="support">
+                <div class="pre-support">
+                    <h3>Premium Support</h3>
+                    <p>As a premium member, you<br>
+                        have a dedicated relationship<br>
+                         manager available 24/7.</p>
+                    <button id="chat">Chat Now</button>
+
+                </div>
+                <div class="acc-status">
+                    <h4>ACCOUNT STATUS</h4>
+                    <div class="verify">
+                        <div>
+                            <img src="images/Container (14).png" alt="verify">
+                        </div>
+                        <div>
+                            <h5>Verified</h5>
+                            <p>Identity and banks linked</p>
+
+                        </div>
+                    
+                    </div>
+                    <div class="bar1">
+                        <div class="fill six"></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        </div>
+    <footer class="footers">
+        <div class="left">
+            <div class="footer-logo">
+                <div class="image"><img src="images/Icon (37).png" alt="logo"></div>
+                <div>© 2026 FINANCYY</div>
+            </div>
+
+        </div>
+        <div class="right">
+            <div class="content">
+                <div><p>Build version 1.0.1</p></div>
+                <div><p>Handcrafted by <a href="#">Marlensoft</a></p></div>
+            </div>
+
+        </div>
+    </footer>
+        
+        
+        
+        <script src="script.js" async defer></script>
+    </body>
+</html>

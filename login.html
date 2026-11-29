@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>Login Page</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body class="main-loginpage">
+        <div class="bg"><img src="images/Icon (21).png" alt="bg-image"></div>
+        <section class="loginpage">
+            
+            <div class="header">
+                <div class="logo">
+                    <div><img src="images/Vector (4).png" alt="logo"></div>
+                </div>
+             <p class="precision">Precision, Transparency & Empowerment.</p>
+           </div>
+        <div class="login-form">
+            <h3>Welcome Back</h3>
+            <p>Enter your details to manage your wealth.</p>
+            <form id="login-form">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="name@company.com">
+                <div id="emailError"></div>
+                <label for="password">Password<a href="#">Forgot password?</a></label>
+                <input type="password" id="password" name="password" placeholder="••••••••">
+                <div id="passwordError"></div>
+                <input type="checkbox" id="signed" name="signed">
+                <label class=keep-sign for="signed">Keep me signed in</label><br>
+                <button type="submit" id="sign-btn" href="dashboard.html">Sign In <img src="images/Icon (23).png" alt="arrow"></button>
+                <span id="formMessage"></span>
+            </form>
+            <hr>
+
+            <p class="acc">Don't have an account? <a href="#">Create Account</a></p>
+        </div>
+        <div class="foot">
+            <p>© 2024 FinanceFlow Inc. Secure 256-bit SSL Encryption.</p>
+        </div>
+        </section>
+        
+        <script src="login.js" async defer></script>
+    </body>
+</html>

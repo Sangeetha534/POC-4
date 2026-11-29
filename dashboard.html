@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>Dashboard page</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body class="dashboard-page">
+    <div class="dashboard">
+        <nav class="navbar">
+        <div class="nav">
+            <div class="left">
+                <div><img src="images/Logo.png" alt="logo"></div>
+                <div><a href="#">financy</a></div>
+            </div>
+
+            <div class="right">
+                <a href="dashboard.html" class="active">Overview</a>
+                <a href="expense.html">Transactions</a>
+                <a href="#analytics">Analytics</a>
+                <a href="profile.html">Account</a>
+                <a href="#wallet">Wallet</a>
+            </div>
+
+            <div class="icons">
+                <a href="#"><img src="images/Frame.png" alt="settings"></a>
+                <a href="#"><img src="images/Frame (3).png" alt="notification"></a>
+                <a id="dashboardProfile"></a>
+            </div>
+            <button class="menu-btn" onclick="toggleMenu()">☰</button>
+        </div>
+    </nav>
+    <div class="stats-grid">
+        <div class="stat-card">
+            <div>
+                <p>Total Balance</p>
+                <strong id="totalEmployees">$45,280.00</strong><br><br>
+                <span><img src="images/Icon (33).png">+2.4% from last month</span>
+            </div>
+            <div class="stat-image">
+                <img src="images/Overlay (4).png" alt="icon">
+            </div>
+        </div>
+        <div class="stat-card">
+            <div>
+                <p>Monthly Income</p>
+                <strong id="activeEmployees">$8,120.00</strong><br><br>
+                <span><img src="images/Icon (34).png">12% over goal</span>
+            </div>
+            <div class="stat-image">
+                <img src="images/Overlay (5).png" alt="icon">
+            </div>
+            
+        </div>
+        <div class="stat-card">
+            <div>
+                <p>Monthly Expenses</p>
+                <strong id="totalPayroll">$3,450.00</strong><br><br>
+               <div class="red">
+                <div class="red-icon"><img src="images/Icon (35).png"></div>
+                <div>5% below average</div>
+                </div>
+            </div>
+            <div class="stat-image">
+                <img src="images/Overlay (6).png" alt="icon">
+            </div>
+        </div>
+        <div class="stat-card">
+            <div>
+                <p>Monthly savings</p>
+                <strong id="totalDepartments">$1,750.00</strong><br><br>
+                <span><img src="images/Icon (34).png">10% over goal</span>
+            </div>
+             <div class="stat-image">
+                <img src="images/Overlay (7).png" alt="icon">
+            </div>
+            
+        </div>
+    </div>
+    <div class="properties">
+        <button type="button" onclick="addIncome()">
+            <div class="property">
+                <div class="image">
+                    <img src="images/Icon wrapper.png" alt="icon">
+                </div>
+                <div class="text">
+                    <h3>Add income</h3>
+                    <p>Create an income manually</p>
+                </div>
+            </div>
+        </button>
+        <div class="property">
+            <div class="image">
+                <img src="images/Icon wrapper (1).png" alt="icon">
+            </div>
+            <div class="text">
+                <h3>Add expense</h3>
+                <p>Create an expense manually</p>
+            </div>
+        </div>
+        <div class="property">
+            <div class="image">
+                <img src="images/Icon wrapper (2).png" alt="icon">
+            </div>
+            <div class="text">
+                <h3>Transfer money</h3>
+                <p>Select the amount and make a transfer</p>
+            </div>
+        </div>
+        <div class="property">
+            <div class="image">
+                <img src="images/Icon wrapper (3).png" alt="icon">
+            </div>
+            <div class="text">
+                <h3>Split expenses</h3>
+                <p>Divide your spends with friends</p>
+            </div>
+        </div>
+    </div>
+    <div class="transaction">
+        <div class="left">
+            <h2>Recent Transactions</h2>
+        </div>
+        <div class="right">
+            <a href="#" class="active">All</a>
+            <a href="#">Food</a>
+            <a href="#">Transport</a>
+            <a href="#">Rent</a>
+            <a href="#">Entertainment</a>
+        </div>
+    </div>
+    <div class="transactions" id="transactions">
+        <div class="transaction-table">
+            <div class="table-head">
+                <span>ENTITY</span>
+                <span>CATEGORY</span>
+                <span>DATE</span>
+                <span>AMOUNT</span>
+                <span>STATUS</span>
+            </div>
+            <div id="transactionList"></div>
+            <div class="view-all">
+                <button id="viewAllButton" onclick="viewAllTransactions()" style="display: none;">
+                    <a>View all transactions</a>
+                </button>
+            </div>
+        </div>
+        <div class="spend">
+            <div class="spending">
+                <div class="spending-heading">
+                    <div><h3>Spending by Category</h3></div>
+                    <div><img src="images/Icon (38).png" alt="three-dots-icon"></div>
+                </div>
+                <div class="rating-bars">
+                    <div class="rating-bar">
+                    <div class="food">
+                        <p>Food & Dining</p>
+                        <p>75%</p>
+                    </div>
+                    <div class="bar">
+                        <div class="fill five"></div>
+                    </div>
+                </div>
+                <div class="rating-bar">
+                    <div class="entertainment">
+                        <p>Entertainment</p>
+                        <p>45%</p>
+                    </div>
+                    <div class="bar">
+                        <div class="fill four"></div>
+                    </div>
+                </div>
+                <div class="rating-bar">
+                    <div class="shopping">
+                        <p>Shopping</p>
+                        <p>92%</p>
+                    </div>
+                    <div class="bar">
+                        <div class="fill three"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+            <div class="insights">
+                <h4>Unlock Insights</h4>
+                <p>Our AI-driven analysis shows you could save<br> $450 this month by reducing<br>
+                   takeout frequency.</p>
+                <button id="start-save">Start Saving Plan</button>
+            </div>
+        </div>
+    </div>
+    <footer class="footers">
+        <div class="left">
+            <div class="footer-logo">
+               <div class="image"><img src="images/Icon (37).png" alt="logo"></div>
+                <div>© 2026 FINANCYY</div>
+            </div>
+
+        </div>
+        <div class="right">
+            <div class="content">
+                <div><p>Build version 1.0.1</p></div>
+                <div><p>Handcrafted by <a href="#">Marlensoft</a></p></div>
+            </div>
+
+        </div>
+    </footer>
+</div>
+<script src="script.js" async defer></script>
+</body>
+</html>

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>Add Expense Page</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body class="expense-page">
+        <nav class="navbar">
+        <div class="nav">
+            <div class="left">
+                <div><img src="images/Logo.png" alt="logo"></div>
+                <div><a href="#">financy</a></div>
+            </div>
+
+            <div class="right">
+                <a href="dashboard.html">Overview</a>
+                <a href="expense.html" class="active">Transactions</a>
+                <a href="#analytics">Analytics</a>
+                <a href="profile.html">Account</a>
+                <a href="#wallet">Wallet</a>
+            </div>
+
+            <div class="icons">
+                <a href="#"><img src="images/Frame.png" alt="settings"></a>
+                <a href="#"><img src="images/Frame (3).png" alt="notification"></a>
+                <a id="expenseProfile"></a>
+            </div>
+            <button class="menu-btn" onclick="toggleMenu()">☰</button>
+        </div>
+    </nav>
+    <div class="expense">
+        <div class="expense-heading">
+            <h3 id="expenseTitle">Add Expense</h3>
+            <p>Enter the details of your latest expenditure to keep your budget on track.</p>
+        </div>
+        <div class="main-section">
+            <div class="left">
+                <form id="expense-form">
+                <label for="entity">Entity</label><br>
+                <input type="text" id="entity" name="entity" placeholder="Entity"><br>
+                <div class="cat-date">
+                    <div class="cat">
+                        <label >Category</label><br>
+                        <select id="category" required>
+                        <option>Select Category</option>
+                        <option>Food</option>
+                        <option>Transport</option>
+                        <option>Rent</option>
+                        <option>Entertainment</option>
+                        <option>Income</option>
+                        </select>
+                    </div>
+                    <div class="date">
+                        <label for="date">Date</label><br>
+                        <input type="date" id="date" name="category" placeholder="dd/mm/yyyy"><br>
+                    </div>
+
+                </div>
+                <div class="amount">
+                
+            
+                <label for="amount">Amount</label><br>
+                <input type="text" id="amount" name="amount" placeholder="$ 1000.00"><br>
+                </div>
+                <label>Status</label><br>
+                <select id="status" required>
+                    <option >Select status</option>
+                    <option>Completed</option>
+                    <option>Scheduled</option>
+                </select><br><br>
+                <label for="note" >Note(Optional)</label><br>
+                <input type="textbox" id="note" placeholder="What was this for?"></input><br>
+                <hr class="hr2">
+                <div class="btns">
+                    <button type="submit" id="saveButton">Add Transaction</button>
+                    <button type="button" id="cancel-btn" onclick="cancelExpense()">Cancel</button>
+                </div>
+
+                </form>
+            </div>
+            
+            <div class="right">
+                <div class="tip">
+                    <div class="image">
+                        <img src="images/Icon (32).png" alt="idea">
+                        <h4>Spending Tip</h4>
+                    </div>
+                    <p>Frequent small expenses likeI’m  daily coffee can add up to<br>
+                       <a href="#">$150/month.</a> Track every going penny to see the bigger I’m <br> picture.</p>
+                </div>
+                <div class="food-dining">
+                    <div class="fd"><img src="images/Food-dining.png" alt="food-dining"></div>
+                    <div class="overlay"></div>
+                    <div class="fd-text">
+                        <h3>BUDGET STATUS</h3>
+                        <h2>Food & Dining</h2>
+                        <div class="r-bar">
+                            <div class="fill one"></div>
+                        </div>
+                        
+                        <p>65% of monthly budget used</p>
+                    </div>
+                    </div>
+               
+                <div class="recent-expenses">
+                    <h2>Recent Expenses</h2>
+                    <div class="row">
+                        <div class="column">
+                            <img src="images/Background.png" alt="cart">
+                            <h4>Grocery store</h4>
+                        </div>
+                        <div><p>-$84.20</p></div>
+                    </div>
+                    <div class="row">
+                        <div class="column">
+                            <img src="images/Background (1).png" alt="cart">
+                            <h4>Gas Station</h4>
+                        </div>
+                        <div><p class="p2">-$45.00</p></div>
+                    </div>
+                    <div class="row">
+                        <div class="column">
+                            <img src="images/Background.png" alt="cart">
+                            <h4>Grocery store</h4>
+                        </div>
+                        <div><p>-$84.20</p></div>
+                    </div>
+                    
+
+                </div>
+
+            </div>
+        </div>
+        </div>
+        
+        <footer class="footers">
+        <div class="left">
+            <div class="footer-logo">
+                <div class="image"><img src="images/Icon (36).png" alt="logo"></div>
+                <div>© 2026 FINANCYY</div>
+            </div>
+
+        </div>
+        <div class="right">
+            <div class="content">
+                <div><p>Build version 1.0.1</p></div>
+                <div><p>Handcrafted by <a href="#">Marlensoft</a></p></div>
+            </div>
+
+        </div>
+    </footer>
+      
+        
+        <script src="script.js" async defer></script>
+    </body>
+</html>
